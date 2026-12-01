@@ -1,4 +1,14 @@
- --1.кто что заказал; 2.отсортировано ко дню заказа
+ --1.кто что заказал;
+ select 
+	u.email,
+	o.id,
+	p.name,
+	o.quantity
+from orders as o
+inner join users as u on o.user_id = u.id 
+inner join products as p on o.product_id = p.id;
+
+ --2. Отсортировано по дню заказа
 select 
 	u.email,
 	o.id,
@@ -18,7 +28,7 @@ where o.user_id is null;
 
  --4.заказы о статусам
  select 
-    u.email, 
+    o.status, 
 	count(*) as order_count 
 from orders as o 
 group by o.status 
