@@ -44,9 +44,9 @@ select * from orders
 where product_id = 58;
 delete from products 
 where id = 58;
-#SQL Error [23503]: ERROR: update or delete on table "products" violates foreign key constraint "orders_product_id_fkey" on table "orders"
-  Detail: Key (id)=(58) is still referenced from table "orders". 
-  PostgreSQL запрещает удалить товар, потому что на него ссылаются существующие заказы
+--SQL Error [23503]: ERROR: update or delete on table "products" violates foreign key constraint "orders_product_id_fkey" on table "orders"
+  --Detail: Key (id)=(58) is still referenced from table "orders". 
+  --PostgreSQL запрещает удалить товар, потому что на него ссылаются существующие заказы
  
 --8.Индекс под новый шаблон запроса
 select * from orders 
