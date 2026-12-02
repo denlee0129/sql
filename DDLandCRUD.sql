@@ -1,6 +1,6 @@
 --1. Спроектируйте таблицу reviews
 
-сreate table reviews (
+create table reviews (
 	user_id integer references users(id),
 	product_id integer references products(id),
 	rating integer not null check (rating between 1 and 5),
